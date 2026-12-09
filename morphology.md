@@ -4,14 +4,8 @@
 
 Roots are divided into two lexical types:
 
-1. Noun roots.
-2. Adjective roots.
-
-This classification describes the lexical type of a root. It does not mean that a root can necessarily be used directly as a noun or adjective in syntax. Morphological transformation or marking may be required.
-
-A bare noun root corresponds to the **inanimate, singular, direct-object form**.
-
-### 1.1 Event-noun-roots
+1. Reg Noun roots.
+2. Event-noun roots.
 
 Event-noun-roots are a subset of noun roots.
 
@@ -21,15 +15,7 @@ They denote actions or events, such as:
 - Becoming.
 - Covering.
 
-They can function as predicates and take arguments, but they remain noun roots. They are not a separate class of ordinary verb roots, nor are they derived from ordinary noun roots.
-
-### 1.2 Adjective roots and adverbs
-
-Adjective roots can be transformed into adverbs.
-
-There are no direct adverb roots.
-
-The exact morphology for transforming adjective roots into usable adjectives or adverbs has not yet been established.
+They can function as predicates and take arguments, but they remain noun roots.
 
 ## 2. Noun structure
 
