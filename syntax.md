@@ -106,6 +106,7 @@ Possible relationships include target, recipient, instrument, location, and sour
 
 How oblique constructions interact with the six possible constituent orders has not yet been fully specified.
 
+for the morphology part of the Oblique, go to https://github.com/yairissahary-create/gleaming-lang-/blob/main/morphology.md#63-oblique
 ## 7. Unresolved syntax
 
 The following remain undecided:

@@ -43,7 +43,7 @@ A noun may also receive case marking and additional recursively stacked suffixes
 
 | Gender | Prefix |
 |---|---|
-| Divine | `ɡɬøɑɱ-` |
+| Divine | `ɡɬɪ͡eːɱ-` |
 | Intelligent | `ɡʊǃ̟ɛ-` |
 | Wild | `jɑɾa-` |
 | Inanimate | `∅` |
@@ -178,7 +178,7 @@ Potential relations include:
 
 The relation is specified by a relating word.
 
-The oblique noun must immediately follow that relating word:
+The oblique noun must immediately follow that relating word
 
 `EVENT – RELATING WORD – OBLIQUE NOUN`
 
@@ -191,6 +191,7 @@ The oblique prefix depends on the first sound of the following form:
 
 The precise position of this prefix relative to gender and other noun morphology has not yet been established.
 
+for the syntax part of the Oblique, go to https://github.com/yairissahary-create/gleaming-lang-/blob/main/syntax.md#6-oblique-constructions
 ## 7. Possession
 
 Possession morphology has not yet been designed.
@@ -235,8 +236,6 @@ Examples:
 | `N–COLL–DU` | Dual |
 | `N–DU–COLL` | Collective |
 
-The exact predicate number forms have not yet been chosen.
-
 ### 8.4 Person
 
 Person suffixes distinguish:
@@ -245,20 +244,4 @@ Person suffixes distinguish:
 - Second person.
 - Third person.
 
-Their exact forms have not yet been chosen.
 
-The transition into `ɬɪ` can be difficult to pronounce after some gender prefixes, particularly `ɡʊǃ̟ɛ-`.
-
-## 9. Unresolved morphology
-
-The following have not yet been specified:
-
-- The exact transformations that make noun roots usable as nouns.
-- The exact transformations that make adjective roots usable as adjectives.
-- Adjective-to-adverb derivation.
-- Possession marking.
-- The grammatical function of `ɬɪ`.
-- Predicate number suffix forms.
-- Person suffix forms.
-- The exact attachment position of the oblique prefix.
-- Any additional constraints on suffix stacking.
