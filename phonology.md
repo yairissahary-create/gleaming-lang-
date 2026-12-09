@@ -27,8 +27,6 @@
 
 The click inventory consists of exactly three phonemes: /ʘ/, /ǃ/, and /ǃ̟/.
 
-/ǂ/ is not part of the inventory.
-
 ## 2. Vowel inventory
 
 The vowel inventory contains 12 phonemes:

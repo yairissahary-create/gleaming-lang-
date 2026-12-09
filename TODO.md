@@ -1,8 +1,10 @@
 # TODO
 
 ## Phonology
-- [ ] Finalize the short vowel inserted in long consonant clusters
-- [ ] Define interactions between phonological repair rules
+- [x] Finalize the short vowel inserted in long consonant clusters
+- it's ɛ̆
+- [x] Define interactions between phonological repair rules
+- first cluster repair, then nazal repair
 
 ## Morphology
 - [ ] Specify the transformations that make noun roots usable as nouns
